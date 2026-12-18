@@ -1,0 +1,47 @@
+{
+  "start": "08:30",
+  "childAge": 5,
+  "snackEveryMin": 150,
+  "items": [
+    {
+      "name": "Drive to the station",
+      "travelMin": 35,
+      "stayMin": 15,
+      "snack": true,
+      "screen": false,
+      "napFriendly": false
+    },
+    {
+      "name": "Train ride, window seats",
+      "travelMin": 95,
+      "stayMin": 20,
+      "snack": false,
+      "screen": true,
+      "napFriendly": true
+    },
+    {
+      "name": "Bus across town",
+      "travelMin": 40,
+      "stayMin": 10,
+      "snack": false,
+      "screen": false,
+      "napFriendly": false
+    },
+    {
+      "name": "Zoo visit",
+      "travelMin": 110,
+      "stayMin": 30,
+      "snack": true,
+      "screen": false,
+      "napFriendly": false
+    },
+    {
+      "name": "Tram to the hotel",
+      "travelMin": 25,
+      "stayMin": 0,
+      "snack": false,
+      "screen": false,
+      "napFriendly": true
+    }
+  ]
+}
